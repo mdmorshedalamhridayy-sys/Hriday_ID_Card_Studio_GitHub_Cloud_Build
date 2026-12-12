@@ -1,0 +1,3 @@
+Build target: Windows 7 SP1 through Windows 11, x64 only.
+Use CPython 3.8 x64. Run build_portable.bat / build_onefile.bat.
+This ZIP is source + build scripts, not a compiled EXE.

@@ -1,0 +1,7 @@
+# Legacy x64 target: build with CPython 3.8 x64 on Windows.
+# Pinned versions chosen for older Windows compatibility; test on target PCs.
+PySide2==5.15.2.1
+opencv-python==4.6.0.66
+numpy==1.24.4
+Pillow==10.4.0
+pyinstaller==5.13.2
